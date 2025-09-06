@@ -1,0 +1,65 @@
+ingredient,store,package_unit,unit_size,price
+beef_ribeye_sliced,Costco,lb,1.0,10.99
+beef_ribeye_sliced,Wegmans,lb,1.0,13.99
+pork_shoulder,BJ's,lb,1.0,2.49
+pork_shoulder,Roche Bros,lb,1.0,3.49
+salmon_fillets,Costco,lb,1.0,9.99
+salmon_fillets,Wegmans,lb,1.0,12.99
+sticky_rice,Wegmans,bag_5lb,1.0,7.99
+sticky_rice,Roche Bros,bag_5lb,1.0,8.99
+soy_sauce,Wegmans,bottle,1.0,3.29
+soy_sauce,Roche Bros,bottle,1.0,3.79
+hawaiian_rolls,Roche Bros,pack_16,1.0,4.99
+hawaiian_rolls,Wegmans,pack_16,1.0,4.49
+prosciutto,Costco,oz_pack,16.0,12.99
+prosciutto,Wegmans,oz_pack,4.0,5.49
+mozzarella,Costco,lb,1.0,5.99
+mozzarella,Roche Bros,lb,1.0,7.49
+wraps_wholegrain,BJ's,pack_10,1.0,4.99
+wraps_wholegrain,Wegmans,pack_10,1.0,5.49
+canned_salmon,Costco,can,1.0,2.29
+canned_salmon,Roche Bros,can,1.0,2.79
+lentils_dry,BJ's,bag_2lb,1.0,3.49
+quinoa_dry,Costco,bag_4lb,1.0,9.99
+chicken_breast,Costco,lb,1.0,3.49
+brown_rice,Costco,bag_5lb,1.0,8.99
+berries_mix,Costco,lb,1.0,3.99
+cucumbers,Wegmans,each,1.0,0.99
+bread,Roche Bros,loaf,1.0,3.99
+cheddar_slices,BJ's,pack_24,1.0,6.49
+flour,BJ's,lb_bag,5.0,3.99
+flour,Roche Bros,lb_bag,5.0,4.99
+butter,Costco,lb,1.0,3.99
+butter,Wegmans,lb,1.0,4.49
+olive_oil,Costco,bottle,1.0,12.99
+olive_oil,Roche Bros,bottle,1.0,13.99
+chicken_stock,Wegmans,carton_32oz,1.0,2.49
+chicken_stock,BJ's,carton_32oz,1.0,2.19
+lemon,Roche Bros,each,1.0,0.89
+lemon,Wegmans,each,1.0,0.79
+capers,Wegmans,jar,1.0,3.99
+capers,Roche Bros,jar,1.0,4.49
+parsley,Roche Bros,bunch,1.0,1.79
+parsley,Wegmans,bunch,1.0,1.49
+ramen_noodles,Wegmans,pack_12oz,12.0,2.49
+gf_ramen_noodles,Wegmans,pack_12oz,12.0,3.99
+miso_paste,Roche Bros,tub,1.0,5.99
+gluten_free_miso,Wegmans,tub,1.0,6.49
+soy_free_miso,Wegmans,tub,1.0,6.99
+nori,Wegmans,pack,1.0,3.49
+corn_kernels,BJ's,bag_16oz,1.0,2.19
+pork_belly_slices,Costco,lb,1.0,6.99
+eggs,Costco,dozen,1.0,3.99
+ginger,Wegmans,knob,1.0,0.99
+garlic,Wegmans,bulb,1.0,0.79
+scallions,Wegmans,bunch,1.0,1.49
+curry_block,Wegmans,box,1.0,4.49
+gf_curry_block,Wegmans,box,1.0,5.49
+df_curry_block,Wegmans,box,1.0,5.49
+breadcrumbs,Wegmans,bag_12oz,1.0,2.49
+gf_breadcrumbs,Wegmans,bag_12oz,1.0,3.99
+neutral_oil,Costco,bottle,1.0,12.99
+frozen_chicken_katsu,Wegmans,pack,1.0,9.99
+gf_frozen_katsu,Wegmans,pack,1.0,11.99
+egg_free_frozen_katsu,Wegmans,pack,1.0,11.49
+df_frozen_katsu,Wegmans,pack,1.0,11.49

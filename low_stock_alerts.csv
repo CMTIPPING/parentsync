@@ -1,0 +1,4 @@
+ingredient,on_hand_qty,on_hand_unit,par_level,message
+olive_oil,0.0,bottle,1.0,Below par – consider restocking.
+butter,0.0,lb,1.0,Below par – consider restocking.
+flour,0.0,lb_bag,1.0,Below par – consider restocking.

@@ -1,0 +1,37 @@
+ingredient,avoid_allergen,substitute,notes
+soy_sauce,gluten,tamari_gluten_free,Use gluten-free tamari 1:1.
+soy_sauce,soy,coconut_aminos,"Sweeter, add pinch of salt."
+flour,gluten,gf_flour_blend,Use cup-for-cup GF flour.
+butter,dairy,olive_oil,Use 3/4 tbsp oil per 1 tbsp butter.
+mozzarella,dairy,dairy_free_mozz,Meltable DF cheese.
+cheddar_slices,dairy,dairy_free_cheese,Choose melt-style DF slices.
+yogurt,dairy,coconut_yogurt,Unsweetened to keep sauces savory.
+sesame_oil,sesame,neutral_oil_plus_toasted_aroma,Use neutral oil + a dash of five-spice.
+gochujang,soy,gochujang_soy_free,Some brands offer soy-free; or use chili paste + miso-free base.
+bread,gluten,gf_bread,Pick kid-approved GF sandwich bread.
+wraps_wholegrain,gluten,gf_wraps,Try almond/cassava flour wraps.
+cheddar_slices,soy,real_cheese,"If soy-free is needed, avoid soy cheese products."
+gochujang,gluten,gf_gochujang,Choose gluten-free gochujang.
+sesame_seeds,sesame,hemp_seeds,"Similar crunch, no sesame."
+parmesan,dairy,nutritional_yeast,For a cheesy finish.
+tortillas_flour,gluten,tortillas_corn,Switch to corn tortillas.
+cheddar,dairy,dairy_free_cheddar,Use meltable DF cheddar.
+sour_cream,dairy,coconut_yogurt,Tangy DF replacement.
+breadcrumbs,gluten,gf_breadcrumbs,Use gluten-free breadcrumbs.
+egg,egg,flax_egg,1 tbsp flax + 3 tbsp water per egg.
+ramen_noodles,gluten,gf_ramen_noodles,Use rice ramen or GF noodles.
+miso_paste,soy,chickpea_miso,Soy-free miso alternative.
+curry_roux_block,gluten,gf_curry_roux,GF curry block or homemade roux.
+curry_roux_block,dairy,df_curry_roux,Dairy-free curry block.
+golden_curry_block,gluten,gf_curry_block,Use GF premade curry block.
+golden_curry_block,dairy,df_curry_block,Use DF premade curry block.
+chicken_cutlet_pack,gluten,gf_chicken_cutlet_pack,Premade GF breaded cutlet.
+ramen_noodles,gluten,gf_ramen_noodles,Use GF ramen or rice noodles.
+miso_paste,soy,soy_free_miso,Use chickpea miso.
+miso_paste,gluten,gluten_free_miso,Choose certified GF miso.
+curry_block,gluten,gf_curry_block,Use GF golden curry or DIY roux.
+curry_block,dairy,df_curry_block,Use dairy-free curry or DIY with coconut milk.
+breadcrumbs,gluten,gf_breadcrumbs,GF panko works well for katsu.
+frozen_chicken_katsu,gluten,gf_frozen_katsu,Pick GF frozen katsu brand.
+frozen_chicken_katsu,egg,egg_free_frozen_katsu,Use egg-free battered cutlets.
+frozen_chicken_katsu,dairy,df_frozen_katsu,Use dairy-free brand.

@@ -1,0 +1,4 @@
+title,due_date,responsible,lead_time_days,remind_offsets_days,submit_url,notes,category,recurrence
+School Picture Day Order Form,2025-10-05,Her,7,"-7,-2,-1",https://example.com/pictures,Order by midnight; paper or online ok,School,
+Soccer Registration,2025-09-30,Him,10,"-10,-3,0",https://example.com/soccer,Upload physical form,Sports,FREQ=YEARLY
+Pediatrician School Form,2025-11-15,Her,14,"-14,-7,-1",,Call for appointment if needed,Health,FREQ=YEARLY

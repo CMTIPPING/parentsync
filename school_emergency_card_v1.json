@@ -1,0 +1,44 @@
+{
+  "template_name": "School Emergency Card v1",
+  "fields": {
+    "child_name": {
+      "source": "children[0].name"
+    },
+    "child_dob": {
+      "source": "children[0].dob"
+    },
+    "doctor_name": {
+      "source": "children[0].doctor"
+    },
+    "doctor_phone": {
+      "source": "children[0].doctor_phone"
+    },
+    "parent1_name": {
+      "source": "parents[0].name"
+    },
+    "parent1_phone": {
+      "source": "parents[0].phone"
+    },
+    "parent2_name": {
+      "source": "parents[1].name"
+    },
+    "parent2_phone": {
+      "source": "parents[1].phone"
+    },
+    "insurance_provider": {
+      "source": "insurance.provider"
+    },
+    "insurance_member_id": {
+      "source": "insurance.member_id"
+    },
+    "allergies": {
+      "source": "children[0].allergies"
+    }
+  },
+  "signature": {
+    "who": "parents[0].signature_id",
+    "x": 420,
+    "y": 80
+  },
+  "notes": "Coordinates/field mapping for PDF fill will go here."
+}

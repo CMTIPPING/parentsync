@@ -1,0 +1,15 @@
+date,planned_recipe,planned_complexity,preferred_complexity,meal_prep_day,suggestion
+2025-09-06,pulled_pork_sliders,smoker,quick,False,Consider swapping to 'grilled_salmon' to match preference 'quick'. (meal_prep_day=False)
+2025-09-07,her_prosciutto_wrap,quick,quick,False,
+2025-09-08,him_pork_bowl,quick,quick,False,
+2025-09-09,kids_chicken_berries,quick,quick,False,
+2025-09-10,grilled_salmon,quick,quick,False,
+2025-09-11,her_salmon_cups,quick,quick,False,
+2025-09-12,him_chicken_quinoa,quick,quick,False,
+2025-09-13,kids_grilled_cheese,quick,quick,False,
+2025-09-14,smoked_turkey_meatballs,quick,quick,False,
+2025-09-15,her_lentil_quinoa,quick,quick,False,
+2025-09-16,him_meatballs_pasta,quick,quick,False,
+2025-09-17,kids_pinwheels,quick,quick,False,
+2025-09-18,chicken_skewers,quick,quick,False,
+2025-09-19,her_med_snack,quick,quick,False,

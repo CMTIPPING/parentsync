@@ -1,0 +1,89 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family Sync Board</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="board">
+    <header>
+      <h1>Family Sync</h1>
+      <div id="date"></div>
+    </header>
+
+    <section class="summary">
+      <div class="chip"><strong>Pickup:</strong> <span id="pickup">—</span></div>
+      <div class="chip"><strong>Dinner:</strong> <span id="dinner">—</span></div>
+      <div class="chip"><strong>Prep Day:</strong> <span id="prep">—</span></div>
+      <div class="chip"><strong>Low Stock:</strong> <span id="lowstock">0</span></div>
+    </section>
+
+    <section class="grid">
+      <div class="tile">
+        <h2>Dinner Swap Suggestion</h2>
+        <p id="swap"></p>
+      </div>
+      <div class="tile">
+        <h2>Prep Tasks (Next 2 Dinners)</h2>
+        <ul id="prep-list"></ul>
+      </div>
+      <div class="tile">
+        <h2>Shopping by Store</h2>
+        <ul id="stores"></ul>
+      </div>
+      <div class="tile"><h2>Guest Mode</h2><div id="guest">Loading...</div></div>
+      <div class="tile"><h2>Allergy & Diet Conflicts</h2><div id="allergies">Loading...</div></div>
+      <div class="tile"><h2>Guest Mode (Today)</h2><div id="guest">No guest set.</div></div>
+      <div class="tile"><h2>Forms & Signatures</h2><div>
+        <a href="forms_hub.html">Open Forms Hub</a>
+      </div>
+      <div id="forms_due"></div>
+      </div>
+      <div class="tile">
+        <h2>Upcoming Forms & Sign-Ups</h2>
+        <ul id="deadlines"></ul>
+        <a class="btn" href="../outputs/deadlines.ics">Download Calendar (ICS)</a>
+      </div>
+    </section>
+
+    <footer>
+      <button id="regen" class="btn">Regenerate Today & ICS</button>
+      <span class="small">Tip: On Echo Show, open this page in Silk and pin as a favorite.</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+
+<script>
+// hook to upgrade forms list into buttons after app.js populated it
+(function upgradeForms(){
+  const el = document.getElementById('forms_due');
+  if(!el) return;
+  const lis = el.querySelectorAll('li');
+  lis.forEach(li => {
+    const text = li.textContent;
+    const idGuess = text.toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_+|_+$/g,'');
+    const btn = document.createElement('button');
+    btn.textContent = 'Mark Completed';
+    btn.style.marginLeft = '8px';
+    btn.onclick = () => completeForm(idGuess);
+    li.appendChild(btn);
+  });
+})();
+</script>
+
+<script>
+async function fillForm(template_id, child_index, signature_id){
+  try{
+    const r = await fetch('/api/forms/autofill_pdf', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({template_id, child_index, signature_id})});
+    const j = await r.json();
+    if(j.ok){
+      window.open(j.path.replace('/mnt/data',''), '_blank');
+    }
+  }catch(e){}
+}
+</script>
+</body>
+</html>

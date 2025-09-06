@@ -1,0 +1,77 @@
+
+<!doctype html><html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forms Hub</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f14;color:#e8f0f8;margin:0;padding:16px}
+.card{background:#131a24;padding:14px;border-radius:12px;margin-bottom:12px}
+input,textarea,button{width:100%;padding:10px;border-radius:10px;border:1px solid #2a3343;background:#0f1520;color:#e8f0f8}
+button{background:#3a86ff;border:none;margin-top:10px}
+a{color:#9ecbff}
+</style></head><body>
+<h1>Forms & Signatures</h1>
+<div class="card">
+  <h3>Family Card</h3>
+  <p>View or edit the information used to autofill forms (kids, parents, doctor, insurance, contacts).</p>
+  <a href="family_card.html">Open Family Card</a>
+</div>
+<div class="card">
+  <h3>Capture Signature</h3>
+  <p>Sign once, reuse everywhere.</p>
+  <a href="sign.html">Open Signature Pad</a>
+</div>
+<div class="card">
+  <h3>Upload Form (Scan/Photo/PDF)</h3>
+  <input type="file" id="file" />
+  <button onclick="send()">Upload</button>
+  <div id="msg"></div>
+</div>
+<script>
+async function send(){
+  const f = document.getElementById('file').files[0];
+  if(!f){ document.getElementById('msg').textContent = 'Choose a file.'; return; }
+  const fd = new FormData(); fd.append('file', f);
+  const r = await fetch('/api/form_upload', {method:'POST', body: fd});
+  const j = await r.json();
+  document.getElementById('msg').textContent = j.ok ? ('Uploaded: ' + j.path) : ('Error: ' + (j.error || 'unknown'));
+}
+</script>
+
+<div class="card">
+  <h3>Autofill PDF</h3>
+  <label>Template</label>
+  <select id="tmpl"></select>
+  <label>Child Index (0 = first child)</label>
+  <input id="child" value="0"/>
+  <label>Signature ID (e.g., parent1)</label>
+  <input id="sig" value="parent1"/>
+  <button onclick="autoFill()">Autofill & Download PDF</button>
+  <div id="msg3"></div>
+</div>
+<script>
+async function loadTemplates(){
+  const r = await fetch('/api/forms/templates');
+  const j = await r.json();
+  const sel = document.getElementById('tmpl');
+  (j||[]).forEach(t => {
+    const opt = document.createElement('option');
+    opt.value = t.id; opt.textContent = t.id;
+    sel.appendChild(opt);
+  });
+}
+async function autoFill(){
+  const template_id = document.getElementById('tmpl').value;
+  const child_index = parseInt(document.getElementById('child').value||'0', 10);
+  const signature_id = document.getElementById('sig').value;
+  const r = await fetch('/api/forms/autofill_pdf', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({template_id, child_index, signature_id})});
+  const j = await r.json();
+  if(j.ok){
+    document.getElementById('msg3').innerHTML = 'Ready: <a href="'+j.path.replace('/mnt/data','')+'" target="_blank">Download PDF</a>';
+  }else{
+    document.getElementById('msg3').textContent = 'Error: ' + (j.error || 'unknown');
+  }
+}
+loadTemplates();
+</script>
+</body></html>
+

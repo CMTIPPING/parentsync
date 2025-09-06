@@ -1,0 +1,72 @@
+recipe_id,ingredient,qty,unit,purchase_unit,note
+bulgogi_beef,beef_ribeye_sliced,2.0,lb,lb,
+bulgogi_beef,soy_sauce,0.5,cup,bottle,
+bulgogi_beef,brown_sugar,3.0,tbsp,lb_bag,
+bulgogi_beef,sesame_oil,2.0,tbsp,bottle,
+bulgogi_beef,garlic,4.0,clove,each,
+bulgogi_beef,ginger,1.0,tbsp,piece,
+bulgogi_beef,asian_pear,1.0,each,each,
+bulgogi_beef,gochujang,1.0,tbsp,tub,
+bulgogi_beef,sticky_rice,3.0,cup_uncooked,bag_5lb,
+pulled_pork_sliders,pork_shoulder,7.0,lb,lb,
+pulled_pork_sliders,bbq_sauce,1.0,cup,bottle,
+pulled_pork_sliders,hawaiian_rolls,16.0,each,pack_16,
+grilled_salmon,salmon_fillets,2.0,lb,lb,
+grilled_salmon,broccoli,2.0,lb,lb,
+her_prosciutto_wrap,prosciutto,4.0,oz,oz_pack,
+her_prosciutto_wrap,mozzarella,4.0,oz,lb,
+her_prosciutto_wrap,wraps_wholegrain,2.0,each,pack_10,
+her_salmon_cups,canned_salmon,1.0,can,can,
+her_lentil_quinoa,lentils_dry,1.0,cup,bag_2lb,
+her_lentil_quinoa,quinoa_dry,1.0,cup,bag_4lb,
+him_chicken_quinoa,chicken_breast,8.0,oz,lb,
+him_chicken_quinoa,quinoa_dry,0.5,cup,bag_4lb,
+him_pork_bowl,pork_shoulder,8.0,oz,lb,
+him_salmon_rice,salmon_fillets,8.0,oz,lb,
+him_salmon_rice,brown_rice,1.0,cup_uncooked,bag_5lb,
+kids_chicken_berries,chicken_breast,4.0,oz,lb,
+kids_chicken_berries,cucumbers,0.5,each,each,
+kids_chicken_berries,berries_mix,1.0,cup,lb,
+kids_grilled_cheese,bread,2.0,slice,loaf,
+kids_grilled_cheese,cheddar_slices,2.0,slice,pack_24,
+chicken_piccata,chicken_breast,2.5,lb,lb,
+chicken_piccata,flour,1.5,cup,lb_bag,
+chicken_piccata,butter,8.0,tbsp,lb,
+chicken_piccata,olive_oil,4.0,tbsp,bottle,
+chicken_piccata,chicken_stock,2.0,cup,carton_32oz,
+chicken_piccata,lemon,2.0,each,each,
+chicken_piccata,capers,0.5,cup,jar,
+chicken_piccata,parsley,1.0,bunch,bunch,
+ramen_basic,ramen_noodles,1.0,,pack,
+ramen_basic,chicken_stock,1.0,,qt,broth base
+ramen_basic,soy_sauce,0.25,,cup,or tamari/coconut aminos
+ramen_basic,miso_paste,2.0,,tbsp,
+ramen_basic,sesame_oil,1.0,,tbsp,
+ramen_basic,pork_belly,0.5,,lb,sliced
+ramen_basic,egg,2.0,,each,soft boiled
+ramen_basic,scallions,0.25,,bunch,sliced
+ramen_basic,nori,2.0,,sheet,
+golden_curry_katsu,curry_roux_block,1.0,,block,check GF/DF if needed
+golden_curry_katsu,chicken_breast,1.0,,lb,for katsu
+golden_curry_katsu,flour,0.5,,cup,for dredge
+golden_curry_katsu,egg,1.0,,each,for dredge
+golden_curry_katsu,breadcrumbs,1.0,,cup,panko
+golden_curry_katsu,onion,1.0,,each,
+golden_curry_katsu,carrot,2.0,,each,
+golden_curry_katsu,potato,2.0,,each,
+golden_curry_katsu,sticky_rice,2.0,,cup,
+golden_curry_shortcut,golden_curry_block,1.0,,box,premade
+golden_curry_shortcut,chicken_cutlet_pack,1.0,,pack,premade katsu
+golden_curry_shortcut,sticky_rice,2.0,,cup,
+ramen_basic,ginger,2.0,tbsp,knob,
+ramen_basic,garlic,6.0,clove,bulb,
+ramen_basic,corn_kernels,2.0,cup,bag_16oz,
+ramen_basic,pork_belly_slices,2.0,lb,lb,
+ramen_basic,eggs,6.0,each,dozen,
+golden_curry_katsu,curry_block,1.0,box,box,
+golden_curry_katsu,neutral_oil,2.0,cup,bottle,
+golden_curry_shortcut,curry_block,1.0,box,box,
+golden_curry_shortcut,frozen_chicken_katsu,1.0,pack,pack,
+golden_curry_shortcut,onion,2.0,each,each,
+golden_curry_shortcut,carrot,3.0,each,each,
+golden_curry_shortcut,potato,4.0,each,each,

@@ -1,0 +1,45 @@
+{
+  "family_name": "Brady",
+  "children": [
+    {
+      "name": "Child A",
+      "dob": "2020-01-01",
+      "school": "Example Preschool",
+      "teacher": "Ms. Smith",
+      "allergies": [],
+      "meds": [],
+      "doctor": "Dr. Pediatric",
+      "doctor_phone": "555-123-4567"
+    }
+  ],
+  "parents": [
+    {
+      "name": "Parent One",
+      "phone": "555-111-2222",
+      "email": "parent1@example.com",
+      "signature_id": "parent1"
+    },
+    {
+      "name": "Parent Two",
+      "phone": "555-333-4444",
+      "email": "parent2@example.com",
+      "signature_id": "parent2"
+    }
+  ],
+  "insurance": {
+    "provider": "Blue Example",
+    "member_id": "ABC123",
+    "group": "G123",
+    "phone": "800-000-0000"
+  },
+  "emergency_contacts": [
+    {
+      "name": "Grandma Example",
+      "phone": "555-777-8888",
+      "relation": "Grandparent"
+    }
+  ],
+  "pickup_authorized": [
+    "Grandma Example"
+  ]
+}

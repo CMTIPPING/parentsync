@@ -1,0 +1,6 @@
+ingredient,on_hand_qty,on_hand_unit,par_level,track
+chicken_breast,2.0,lb,2.0,True
+sticky_rice,1.0,bag_5lb,1.0,True
+olive_oil,0.0,bottle,1.0,True
+butter,0.0,lb,1.0,True
+flour,0.0,lb_bag,1.0,True

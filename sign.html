@@ -1,0 +1,43 @@
+
+<!doctype html><html><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signature</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b0f14;color:#e8f0f8;margin:0;padding:16px}
+.card{background:#131a24;padding:14px;border-radius:12px;margin-bottom:12px}
+input,button{width:100%;padding:10px;border-radius:10px;border:1px solid #2a3343;background:#0f1520;color:#e8f0f8}
+button{background:#3a86ff;border:none;margin-top:10px}
+canvas{background:#0f1520;border:1px solid #2a3343;border-radius:10px;width:100%;height:220px;touch-action:none}
+</style></head><body>
+<h1>Signature Pad</h1>
+<div class="card">
+  <label>Signature Name (e.g., parent1)</label>
+  <input id="name" placeholder="parent1" />
+  <canvas id="pad" width="800" height="220"></canvas>
+  <div style="display:flex; gap:8px">
+    <button onclick="clearPad()">Clear</button>
+    <button onclick="save()">Save Signature</button>
+  </div>
+  <div id="msg"></div>
+</div>
+<script>
+const canvas = document.getElementById('pad');
+const ctx = canvas.getContext('2d');
+let drawing = false, lastX=0, lastY=0;
+function pos(e){ const r = canvas.getBoundingClientRect(); const t = e.touches? e.touches[0]: e; return {x:(t.clientX-r.left)*(canvas.width/r.width), y:(t.clientY-r.top)*(canvas.height/r.height)};}
+function start(e){ drawing=true; const p=pos(e); lastX=p.x; lastY=p.y; }
+function move(e){ if(!drawing) return; const p=pos(e); ctx.beginPath(); ctx.moveTo(lastX,lastY); ctx.lineTo(p.x,p.y); ctx.lineWidth=3; ctx.lineCap='round'; ctx.strokeStyle='#e8f0f8'; ctx.stroke(); lastX=p.x; lastY=p.y; }
+function end(){ drawing=false; }
+canvas.addEventListener('mousedown',start); canvas.addEventListener('mousemove',move); window.addEventListener('mouseup',end);
+canvas.addEventListener('touchstart',e=>{start(e); e.preventDefault();}); canvas.addEventListener('touchmove',e=>{move(e); e.preventDefault();}); canvas.addEventListener('touchend',end);
+function clearPad(){ ctx.clearRect(0,0,canvas.width,canvas.height); }
+async function save(){
+  const name = document.getElementById('name').value.trim();
+  if(!name){ document.getElementById('msg').textContent = 'Enter a signature name.'; return; }
+  const dataUrl = canvas.toDataURL('image/png');
+  const res = await fetch('/api/signature', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({name, image_base64: dataUrl})});
+  const j = await res.json();
+  document.getElementById('msg').textContent = j.ok ? 'Saved!' : ('Error: ' + (j.error||'unknown'));
+}
+</script>
+</body></html>

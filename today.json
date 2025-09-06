@@ -1,0 +1,67 @@
+{
+  "today": "2025-09-06",
+  "availability": {
+    "who_off": "none",
+    "dinner_preference": "quick",
+    "meal_prep_day": false
+  },
+  "dinner": {
+    "recipe_id": "pulled_pork_sliders",
+    "date": "2025-09-06"
+  },
+  "swap": {
+    "planned_recipe": "pulled_pork_sliders",
+    "planned_complexity": "smoker",
+    "preferred_complexity": "quick",
+    "suggestion": "Consider swapping to 'grilled_salmon' to match preference 'quick'. (meal_prep_day=False)"
+  },
+  "prep_tasks": [],
+  "alerts": {
+    "low_stock_count": 3
+  },
+  "shopping_by_store": [
+    {
+      "store": "BJ's",
+      "total_cost": 85.15
+    },
+    {
+      "store": "Costco",
+      "total_cost": 328.29
+    },
+    {
+      "store": "Roche Bros",
+      "total_cost": 15.96
+    },
+    {
+      "store": "Wegmans",
+      "total_cost": 104.65
+    }
+  ],
+  "next_deadlines": [
+    {
+      "title": "Soccer Registration",
+      "reminder_date": "2025-09-20",
+      "submit_url": "https://example.com/soccer"
+    },
+    {
+      "title": "Soccer Registration",
+      "reminder_date": "2025-09-27",
+      "submit_url": "https://example.com/soccer"
+    },
+    {
+      "title": "School Picture Day Order Form",
+      "reminder_date": "2025-09-28",
+      "submit_url": "https://example.com/pictures"
+    },
+    {
+      "title": "Soccer Registration",
+      "reminder_date": "2025-09-30",
+      "submit_url": "https://example.com/soccer"
+    },
+    {
+      "title": "School Picture Day Order Form",
+      "reminder_date": "2025-10-03",
+      "submit_url": "https://example.com/pictures"
+    }
+  ]
+}

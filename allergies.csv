@@ -1,0 +1,10 @@
+allergen,active,notes
+dairy,False,
+gluten,False,
+egg,False,
+peanut,False,
+tree_nut,False,
+soy,False,
+fish,False,
+shellfish,False,
+sesame,False,
